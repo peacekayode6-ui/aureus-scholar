@@ -1,0 +1,3 @@
+{"name":"Aureus Scholar","short_name":"Aureus","start_url":"./","display":"standalone",
+"background_color":"#0a1a36","theme_color":"#0a1a36",
+"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
