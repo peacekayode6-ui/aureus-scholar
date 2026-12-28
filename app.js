@@ -25,6 +25,7 @@ async function fetchAll(build) {
 const views = {
   "": () => show(`
     <h1>Study smarter.<br><span class="msg">Pass with distinction.</span></h1>
+    <p><span style="border:1px solid #e6b84a;color:#e6b84a;border-radius:99px;padding:3px 14px;font-size:14px">For OAU students</span></p>
     <p class="muted">Timed exam practice for OAU students in every department.</p>
     <a class="btn" href="#/signup">Get started</a><a class="btn ghost" href="#/signin">Sign in</a>
     <div class="grid">
